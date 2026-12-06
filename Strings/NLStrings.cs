@@ -2014,6 +2014,22 @@ partial class NLString
 			Eng	= "Aura set to %S",
 			Rus	= "Аура стала %S"
 		},
+		UI_HINT_AIQUICKITEMS = new( System, UI_HINT_AIQUICKITEMS ) {
+			Eng	= "AI: Quick Items only",
+			Rus	= "ИИ: только быстрые предметы"
+		},
+		UI_HINT_AIQUICKDISCS = new( System, UI_HINT_AIQUICKDISCS ) {
+			Eng	= "AI: Quick Disciplines only",
+			Rus	= "ИИ: только быстрые дисциплины"
+		},
+		UI_HINT_ALWAYSRUN = new( System, UI_HINT_ALWAYSRUN ) {
+			Eng	= "Always Run",
+			Rus	= "Всегда бежать"
+		},
+		UI_HINT_COMBATMSG = new( System, UI_HINT_COMBATMSG ) {
+			Eng	= "Combat Messages",
+			Rus	= "Боевые сообщения"
+		},
 #endregion System
 #region Game
 		_actor = new( Game, _actor ) {

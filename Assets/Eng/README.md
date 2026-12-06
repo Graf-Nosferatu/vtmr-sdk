@@ -25,5 +25,10 @@ Increased the bonus at level 5. The duration no longer depends on the level and 
 #### Experimental
 The following changes are integrated into widescreen fix by behar, because without it the widescreen interface would not work correctly
 - Increased the number of slots for items (without hotkeys) to 7
-- Increased the number of slots for disciplines (without hotkeys) to 10
-- Increased the angle of the camera's ascend
+- Increased the number of slots for disciplines to 10 (hotkeys 1-0)
+- Increased the angle of the camera's ascend (configure in ini file)
+- The AI settings 'only quick disciplines/items' work without constant reinstallation in the settings and are added to the status panel
+- Added 'Always run' setting (configure in ini file or status panel)
+- Pathfinding improvements (there is progress, but calibration is still required)
+- 'Regroup' button now also teleports the rest of the team members to the current player (configure in ini file)
+- 'H' key now forces all team members to use discipline 'Blood Healing' (configure in ini file)

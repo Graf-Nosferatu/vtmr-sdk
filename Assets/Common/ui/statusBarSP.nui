@@ -6,10 +6,6 @@ pos=0,0
 
 quad mat=StatusBarSP pos=-64,0 size=768,139
 
-; Widescreen
-;quad mat=widescreen_black_256x128 pos=-256,0 size=256,128
-;quad mat=widescreen_black_256x128 pos=640,0 size=256,128
-
 element scrollslider name=sbScrollSlider pos=474,93 size=8,8 bitmap=StatusBarSlider.tga
 element scrollbar name=sbScrollBar pos=474,93 size=8,42 flags=0x02 vertical=1 slider=sbScrollSlider
 element textbox name=sbTextbox pos=164,94 size=308,41 flags=0x02 font=defaultFont10 maxItems=100 textboxflags=0x04 vscrollbar=sbScrollBar
@@ -22,22 +18,30 @@ element checkbox name=sbQuestButton flags=0x02 checkedbitmap=spsbQuestButtonDep.
 element checkbox name=sbDisciplineButton flags=0x02 pos=129,47 size=26,32 checkedbitmap=spsbDisciplinesButtonDep.tga hintstring=UI_HINT_DISCIPLINEBUTTON
 element button name=sbMapButton flags=0x02 depressed=spsbMapButtonDep pos=114,10 size=26,32 hintstring=UI_HINT_MAPBUTTON
 
-element icongrid name=sbQuickuse pos=496,84 size=189,32 gridsize=7,1 flags=0x02
+element icongrid name=sbQuickuse pos=499,84 size=189,32 gridsize=7,1 flags=0x02
 
 ; discipline slots
 element disciplineslot name=sbDiscipline0 pos=547,42 size=27,32 flags=0x02
-element disciplineslot name=sbDiscipline1 pos=577,42 size=27,32 flags=0x02
-element disciplineslot name=sbDiscipline2 pos=607,42 size=27,32 flags=0x02
-element disciplineslot name=sbDiscipline3 pos=637,42 size=27,32 flags=0x02
-element disciplineslot name=sbDiscipline4 pos=667,42 size=27,32 flags=0x02
+element disciplineslot name=sbDiscipline1 pos=578,42 size=27,32 flags=0x02
+element disciplineslot name=sbDiscipline2 pos=609,42 size=27,32 flags=0x02
+element disciplineslot name=sbDiscipline3 pos=640,42 size=27,32 flags=0x02
+element disciplineslot name=sbDiscipline4 pos=671,42 size=27,32 flags=0x02
 element disciplineslot name=sbDiscipline5 pos=547,7 size=27,32 flags=0x02
-element disciplineslot name=sbDiscipline6 pos=577,7 size=27,32 flags=0x02
-element disciplineslot name=sbDiscipline7 pos=607,7 size=27,32 flags=0x02
-element disciplineslot name=sbDiscipline8 pos=637,7 size=27,32 flags=0x02
-element disciplineslot name=sbDiscipline9 pos=667,7 size=27,32 flags=0x02
+element disciplineslot name=sbDiscipline6 pos=578,7 size=27,32 flags=0x02
+element disciplineslot name=sbDiscipline7 pos=609,7 size=27,32 flags=0x02
+element disciplineslot name=sbDiscipline8 pos=640,7 size=27,32 flags=0x02
+element disciplineslot name=sbDiscipline9 pos=671,7 size=27,32 flags=0x02
 
 ; "current" discipline
 element disciplineslot name=sbCurrentDiscipline pos=495,19 size=40,48 flags=0x02
+
+; AI quick-bar toggles: items only / disciplines only
+element checkbox name=sbAiQuickItems pos=-59,84 size=26,32 flags=0x02 checkedbitmap=aiQuickItems hintstring=UI_HINT_AIQUICKITEMS
+element checkbox name=sbAiQuickDisc pos=-29,84 size=26,32 flags=0x02 checkedbitmap=aiQuickDiscs hintstring=UI_HINT_AIQUICKDISCS
+; always-run toggle: run to the click target
+element checkbox name=sbAlwaysRun pos=-59,47 size=26,32 flags=0x02 checkedbitmap=stsbAdvancementDep hintstring=UI_HINT_ALWAYSRUN
+; combat messages toggle: same as "combatmessages on/off"
+element checkbox name=sbCombatMsgs pos=-44,10 size=26,32 flags=0x02 checkedbitmap=stopListsDep hintstring=UI_HINT_COMBATMSG
 
 ; here are the party command buttons
 element checkbox name=sbAttackRadio flags=0x06 checkedbitmap=spsbAttackButtonDep.tga pos=65,82 size=26,32 hintstring=UI_HINT_OFFENSIVE
